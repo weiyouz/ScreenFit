@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "checked": "2026-12-26",
+  "panels": [
+    {
+      "id": "apple-ipad-mini-a17",
+      "name": "Apple iPad mini (A17 Pro)",
+      "kind": "tablet",
+      "platform": "ios",
+      "side": "main",
+      "w": 2266,
+      "h": 1488,
+      "aliases": [
+        "iPad mini A17 Pro",
+        "iPad mini 7"
+      ],
+      "source": "https://support.apple.com/en-mide/121456"
+    },
+    {
+      "id": "apple-ipad-air-11-m3",
+      "name": "Apple iPad Air 11″ (M3)",
+      "kind": "tablet",
+      "platform": "ios",
+      "side": "main",
+      "w": 2360,
+      "h": 1640,
+      "aliases": [
+        "iPad Air 11 M3",
+        "iPad Air M3 11"
+      ],
+      "source": "https://support.apple.com/en-lamr/122241"
+    },
+    {
+      "id": "apple-ipad-air-13-m3",
+      "name": "Apple iPad Air 13″ (M3)",
+      "kind": "tablet",
+      "platform": "ios",
+      "side": "main",
+      "w": 2732,
+      "h": 2048,
+      "aliases": [
+        "iPad Air 13 M3",
+        "iPad Air M3 13"
+      ],
+      "source": "https://support.apple.com/en-au/122242"
+    },
+    {
+      "id": "apple-ipad-pro-11-m4",
+      "name": "Apple iPad Pro 11″ (M4)",
+      "kind": "tablet",
+      "platform": "ios",
+      "side": "main",
+      "w": 2420,
+      "h": 1668,
+      "aliases": [
+        "iPad Pro 11 M4",
+        "iPad Pro M4 11"
+      ],
+      "source": "https://support.apple.com/en-ie/119892"
+    },
+    {
+      "id": "apple-ipad-pro-13-m4",
+      "name": "Apple iPad Pro 13″ (M4)",
+      "kind": "tablet",
+      "platform": "ios",
+      "side": "main",
+      "w": 2752,
+      "h": 2064,
+      "aliases": [
+        "iPad Pro 13 M4",
+        "iPad Pro M4 13"
+      ],
+      "source": "https://support.apple.com/en-ie/119891"
+    },
+    {
+      "id": "apple-iphone-16-pro",
+      "name": "Apple iPhone 16 Pro",
+      "kind": "phone",
+      "platform": "ios",
+      "side": "main",
+      "w": 2622,
+      "h": 1206,
+      "aliases": [
+        "iPhone 16 Pro"
+      ],
+      "source": "https://support.apple.com/en-us/121031"
+    },
+    {
+      "id": "google-pixel-tablet",
+      "name": "Google Pixel Tablet",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 2560,
+      "h": 1600,
+      "aliases": [
+        "Pixel Tablet"
+      ],
+      "source": "https://support.google.com/googlepixeltablet/answer/13555146?hl=en"
+    },
+    {
+      "id": "lenovo-legion-8-8-3",
+      "name": "Lenovo Legion Tab 8.8″ (3)",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 2560,
+      "h": 1600,
+      "aliases": [
+        "Legion Tab Gen 3",
+        "Lenovo Legion Tab Gen 3"
+      ],
+      "source": "https://psref.lenovo.com/Product/Lenovo_Tablets/Legion_Tab_8_8_3?MT=ZAG3&tab=model"
+    },
+    {
+      "id": "oneplus-pad-3",
+      "name": "OnePlus Pad 3",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 3392,
+      "h": 2400,
+      "aliases": [
+        "一加平板 3"
+      ],
+      "source": "https://www.oneplus.com/ca_en/oneplus-pad-3/specs"
+    },
+    {
+      "id": "oppo-find-n6-inner",
+      "name": "OPPO Find N6",
+      "kind": "phone",
+      "platform": "android",
+      "side": "inner",
+      "w": 2480,
+      "h": 2248,
+      "aliases": [
+        "Find N6",
+        "Find N6 卫星通信版",
+        "OPPO Find N6 卫星通信版",
+        "PLP110"
+      ],
+      "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/"
+    },
+    {
+      "id": "oppo-find-n6-outer",
+      "name": "OPPO Find N6",
+      "kind": "phone",
+      "platform": "android",
+      "side": "outer",
+      "w": 2616,
+      "h": 1140,
+      "aliases": [
+        "Find N6",
+        "Find N6 卫星通信版",
+        "OPPO Find N6 卫星通信版",
+        "PLP110"
+      ],
+      "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/"
+    },
+    {
+      "id": "samsung-tab-s10-plus",
+      "name": "Samsung Galaxy Tab S10+",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 2800,
+      "h": 1752,
+      "aliases": [
+        "Galaxy Tab S10+",
+        "Galaxy Tab S10 Plus",
+        "Samsung Galaxy Tab S10 Plus"
+      ],
+      "source": "https://news.samsung.com/ca/galaxy-tab-s10-series-is-samsungs-ai-ready-tablet"
+    },
+    {
+      "id": "samsung-tab-s10-ultra",
+      "name": "Samsung Galaxy Tab S10 Ultra",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 2960,
+      "h": 1848,
+      "aliases": [
+        "Galaxy Tab S10 Ultra"
+      ],
+      "source": "https://news.samsung.com/ca/galaxy-tab-s10-series-is-samsungs-ai-ready-tablet"
+    },
+    {
+      "id": "samsung-z-fold7-inner",
+      "name": "Samsung Galaxy Z Fold7",
+      "kind": "phone",
+      "platform": "android",
+      "side": "inner",
+      "w": 2184,
+      "h": 1968,
+      "aliases": [
+        "Galaxy Z Fold7",
+        "Z Fold7"
+      ],
+      "source": "https://news.samsung.com/global/samsung-galaxy-z-fold7-raising-the-bar-for-smartphones"
+    },
+    {
+      "id": "samsung-z-fold7-outer",
+      "name": "Samsung Galaxy Z Fold7",
+      "kind": "phone",
+      "platform": "android",
+      "side": "outer",
+      "w": 2520,
+      "h": 1080,
+      "aliases": [
+        "Galaxy Z Fold7",
+        "Z Fold7"
+      ],
+      "source": "https://news.samsung.com/global/samsung-galaxy-z-fold7-raising-the-bar-for-smartphones"
+    },
+    {
+      "id": "xiaomi-pad-7-pro",
+      "name": "Xiaomi Pad 7 Pro",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 3200,
+      "h": 2136,
+      "aliases": [
+        "小米平板 7 Pro",
+        "Mi Pad 7 Pro"
+      ],
+      "source": "https://www.mi.com/prod/xiaomi-pad-7-pro/specs"
+    },
+    {
+      "id": "xiaomi-pad-7s-pro",
+      "name": "Xiaomi Pad 7S Pro 12.5",
+      "kind": "tablet",
+      "platform": "android",
+      "side": "main",
+      "w": 3200,
+      "h": 2136,
+      "aliases": [
+        "小米平板 7S Pro",
+        "小米平板 7S Pro 12.5",
+        "Xiaomi Pad 7S Pro",
+        "Mi Pad 7S Pro"
+      ],
+      "source": "https://www.mi.com/prod/xiaomi-pad-7s-pro/specs"
+    }
+  ],
+  "ratios": [
+    {
+      "name": "16∶9",
+      "w": 2560,
+      "h": 1440
+    },
+    {
+      "name": "16∶10",
+      "w": 2560,
+      "h": 1600
+    },
+    {
+      "name": "3∶2",
+      "w": 2400,
+      "h": 1600
+    },
+    {
+      "name": "4∶3",
+      "w": 2048,
+      "h": 1536
+    }
+  ]
+}

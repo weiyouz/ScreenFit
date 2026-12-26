@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src data:; frame-src 'none'; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'"
+    />
+    <title>ScreenFit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="window" id="window">
+      <div class="shell" id="app">
+        <aside id="sidebar" aria-label="Navigation">
+          <div class="brand"><span class="mark" data-icon="brand"></span><span>ScreenFit</span></div>
+          <nav id="nav" aria-label="ScreenFit"></nav>
+          <div id="quick"></div>
+        </aside>
+        <main id="main" tabindex="-1">
+          <header id="header"></header>
+          <div id="content"><p class="alertLoad" role="status">ScreenFit…</p></div>
+        </main>
+      </div>
+      <div id="veil" hidden data-action="close"></div>
+      <section role="dialog" aria-modal="true" aria-labelledby="drawerTitle" id="drawer" hidden></section>
+      <div id="toast" role="status" aria-live="polite" hidden></div>
+    </div>
+    <script src="components.js"></script>
+    <script src="locale.js"></script>
+    <script src="art.js"></script>
+    <script src="views.js"></script>
+    <script src="fit-math.js"></script>
+    <script src="library.js"></script>
+    <script src="editor.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
